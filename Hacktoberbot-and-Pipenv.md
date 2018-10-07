@@ -25,7 +25,7 @@ The remainder of the commands in this wiki assume that you are in the project's 
 
 Next, install the Hacktoberbot environment from the project's `Pipfile`:
 
-   $ pipenv install
+    $ pipenv install
 
 This will create a virtual environment for the project and install all of the required modules.
 
