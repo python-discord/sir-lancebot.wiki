@@ -1,5 +1,3 @@
-# Test Server
-
 Create a test Discord server if you haven't got one already:
 
 ![](https://i.imgur.com/49gBlQIl.png)
