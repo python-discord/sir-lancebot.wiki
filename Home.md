@@ -1,5 +1,5 @@
 
-Please ensure you read the [contributing guidelines](https://github.com/python-discord/seasonalbot/wiki/CONTRIBUTING.md) in full.
+Please ensure you read the [contributing guidelines](https://github.com/python-discord/seasonalbot/blob/master/CONTRIBUTING.md) in full.
 
 1. [Requirements](#requirements)
 2. [Test Server & Bot](#test-server--bot)
@@ -57,3 +57,13 @@ When you start working on a new pull request, you should create a new branch jus
 Once you finish a pull request, you can delete your branch and pull the changes from the original repository into your master branch. With the master branch updated, you can now create a new branch to work on something else.
 
 Note: You should never commit directly to the original repository's `master` branch. All additions to the `master` branch of the original repository **must** be put through a PR first.
+
+#### Git Hooks with pre-commit
+
+As described in the contributing guidelines, your changes must successfully pass linting checks before they can be merged. Every time you attempt to commit, pre-commit will run the linter. If the linter fails, your commit will be cancelled. Don't worry, your changes won't be lost; you'll just need to fix the linting errors and try to commit again. 
+
+Run the following command in a terminal to install the pre-commit hooks:
+
+```bash
+pipenv run precommit
+```
