@@ -1,4 +1,4 @@
-Create a `.env` file in your project root and copy the following text into it:
+Create a text file named `.env` (*Note: The entire file name is literally `.env`*) in your project root and copy the following text into it:
 
 ```
 SEASONALBOT_DEBUG=True
@@ -17,4 +17,4 @@ Note: These are only the basic environment variables. They will get the bot runn
 
 ### Further Reading
 
-- [Environment Variables (youtube)](https://youtu.be/bEroNNzqlF4?t=27)
+- [Environment Variables (Youtube)](https://youtu.be/bEroNNzqlF4?t=27)
