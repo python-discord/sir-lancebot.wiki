@@ -30,7 +30,7 @@ Once you have your fork, you need to download it onto your computer. This is don
 This process can vary depending on which code editor/IDE you use. If you are new to this you may find it easier to use PyCharm. Refer to one of the following guides:
 
 * [[PyCharm|Getting Started with PyCharm]]
-* [[Console|Getting Started with the Console]]
+* [[Command Line|Getting Started with the Command Line]]
 
 ### Working with Git
 
