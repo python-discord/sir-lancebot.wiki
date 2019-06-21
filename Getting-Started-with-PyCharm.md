@@ -1,9 +1,7 @@
 If you haven't already done so, [[create a test server|Creating a Test Server]], [[create a test bot|Creating a Bot Account]], and [[fork the repository|Creating a Fork]].
 
 1. [What is PyCharm?](#what-is-pycharm)
-2. [Configuration](#cofngiuration)
-    1. [Environment Variables](#environment-variables)
-    2. [PyCharm Project Config](#pycharm-project-config)
+2. [Configuration](#configuration)
 3. [Running the Bot](#running-the-bot)
 4. [Further Reading](#further-reading)
 
@@ -29,27 +27,8 @@ PyCharm will automatically detect the Pipfile in the project install the depende
 
 ### Configuration
 
-#### Environment Variables:
+Create the `.env` file as described in _[[Configuring Environment Variables]]_. Then, copy the contents of the file.
 
-Create a `.env` file in your project root and copy the following text into it:
-```
-SEASONALBOT_DEBUG=True
-SEASONALBOT_TOKEN=0
-SEASONALBOT_GUILD=0
-SEASONALBOT_ADMIN_ROLE_ID=0
-CHANNEL_ANNOUNCEMENTS=0
-CHANNEL_DEVLOG=0
-```
-
-Set `SEASONALBOT_TOKEN` to the token you obtained in _[[Creating a Bot Account]]_. 
-
-To retrieve IDs for your test server, first enable developer mode for your Discord client in `Settings → Appearance → Advanced`. From now on a `Copy ID` option will appear when you right click your server icon, channels, and roles (in `Server Settings → Roles`). Use this technique to retrieve the IDs and set the corresponding environment variables.
-
-Note: These are only the basic environment variables. They will get the bot running, but certain features may not work unless some other environment variables are set (e.g. API tokens). See [`constants.py`](https://github.com/python-discord/seasonalbot/blob/master/bot/constants.py) for the rest of them; they'll be the constants that are using `environ.get`.
-
-#### PyCharm Project Config:
-
-Copy the contents of your `.env` file first.  
 Click the `Add Configuration` button in the top right of the window.
 
 ![](https://i.imgur.com/Qj2RDwU.png)
@@ -79,4 +58,3 @@ From now on, to run the bot you only need to click the `Run` button in the top r
 ### Further Reading
 
 - [PyCharm](https://www.jetbrains.com/help/pycharm/quick-start-guide.html)
-- [Environment Variables (youtube)](https://youtu.be/bEroNNzqlF4?t=27)
