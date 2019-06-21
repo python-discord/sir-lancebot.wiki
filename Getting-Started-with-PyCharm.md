@@ -1,4 +1,4 @@
-# Getting Started With PyCharm
+# Getting Started with PyCharm
 
 Please ensure you read the [contributing guidelines](CONTRIBUTING.md) in full.
 
