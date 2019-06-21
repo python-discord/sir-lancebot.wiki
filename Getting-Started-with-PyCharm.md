@@ -4,7 +4,8 @@ If you haven't already done so, [[create a test server|Creating a Test Server]],
 2. [Configuration](#cofngiuration)
     1. [Environment Variables](#environment-variables)
     2. [PyCharm Project Config](#pycharm-project-config)
-5. [Further Reading](#further-reading)
+3. [Running the Bot](#running-the-bot)
+4. [Further Reading](#further-reading)
 
 ### What is PyCharm?  
 
@@ -40,11 +41,11 @@ CHANNEL_ANNOUNCEMENTS=0
 CHANNEL_DEVLOG=0
 ```
 
-Edit the variable values to match your own bot token that you put aside earlier, the ID of your Guild, the Announcements and Dev-logs channel IDs and the admin role ID. To get the role ID, you can make it mentionable, and send an escaped mention like `\@admin`:
+Set `SEASONALBOT_TOKEN` to the token you obtained in _[[Creating a Bot Account]]_. 
 
-![](https://i.imgur.com/qANC8jA.png)
+To retrieve IDs for your test server, first enable developer mode for your Discord client in `Settings → Appearance → Advanced`. From now on a `Copy ID` option will appear when you right click your server icon, channels, and roles (in `Server Settings → Roles`). Use this technique to retrieve the IDs and set the corresponding environment variables.
 
-Note: These are only the basic environment variables. Each season will likely have their own variables needing to set, so be sure to check out the respective seasonal setups that you're working on.
+Note: These are only the basic environment variables. They will get the bot running, but certain features may not work unless some other environment variables are set (e.g. API tokens). See [`constants.py`](https://github.com/python-discord/seasonalbot/blob/master/bot/constants.py) for the rest of them; they'll be the constants that are using `environ.get`.
 
 #### PyCharm Project Config:
 
@@ -54,6 +55,7 @@ Click the `Add Configuration` button in the top right of the window.
 ![](https://i.imgur.com/Qj2RDwU.png)
 
 In the Configuration Window do the following:
+
 1. Click the plus on the top left and select `Python`.  
 2. Add `bot` to the `Script path` input box.
 5. Add `-m` to the `Interpreter options` input box.
@@ -67,6 +69,8 @@ Click the folder icon for the `Environment variables` input box. In the new wind
 Note: This should have your actual bot token and IDs as the values. If you copied the blank template from above and didn't update it, go back to do so first.
 
 Click `OK` to save and close the Configuration window.
+
+### Running the Bot
 
 From now on, to run the bot you only need to click the `Run` button in the top right of PyCharm:
 
