@@ -1,3 +1,13 @@
+This is a basic guide only meant to get you started with git. For in-depth resources, see [this](https://try.github.io/).
+
+1. [Cloning the Repository](#cloning-the-repository)
+2. [Adding Upstream Remote](#adding-upstream-remote)
+3. [Creating a New Branch](#creating-a-new-branch)
+4. [Staging Changes](#staging-changes)
+5. [Committing Changes](#committing-changes)
+6. [Pushing Commits](#pushing-commits)
+7. [Pulling Changes](#pulling-changes)
+
 ### Cloning the Repository
 
 Download your fork of the repository to your computer by cloning it. You should have already retrieved your fork's Git URL as described in _[[Creating a Fork]]_.
