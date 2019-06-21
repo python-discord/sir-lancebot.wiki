@@ -27,7 +27,7 @@ You will need to create your own copy of the repository. This is done by [[creat
 
 Once you have your fork, you need to download it onto your computer. This is done by _cloning_ the repository. Once you have cloned it, you should proceed to install the project's dependencies.
 
-This process can vary depending on which code editor/IDE you use. If you are new to this you may find it easier to use PyCharm. Refer to one of the following guides:
+Cloning and installing dependencies may be done differently depending on your code editor/IDE, so different guides have been written to explain those processes in detail. If you are new to this you may find it easier to use PyCharm. Refer to one of the following guides:
 
 * [[PyCharm|Getting Started with PyCharm]]
 * [[Command Line|Getting Started with the Command Line]]
