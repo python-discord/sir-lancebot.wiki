@@ -1,6 +1,6 @@
 ### Cloning the Repository
 
-Download your fork of the repository to your computer by cloning it. You should have already retrieved your fork's Git URL as described in the _[[Creating a Fork]]_ page.
+Download your fork of the repository to your computer by cloning it. You should have already retrieved your fork's Git URL as described in _[[Creating a Fork]]_.
 
 ```bash
 git clone https://github.com/yourname/seasonalbot
