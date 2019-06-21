@@ -1,6 +1,7 @@
-1. [](#)
-1. [](#)
-1. [](#)
+1. [Repository Set Up](#repository-set-up)
+2. [Installing Dependencies](#installing-dependencies)
+3. [Configuration](#configuration)
+4. [Running the Bot](#running-the-bot)
 
 ### Repository Set Up
 
