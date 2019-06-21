@@ -37,11 +37,12 @@ If you use SSH, use `git@github.com:python-discord/seasonalbot.git` for the URL 
 
 ### Creating a New Branch
 
-You will be committing your changes to a new branch rather than to `master`. This is done for the sake of organisation; the reasons for this become clearer once you start to work on multiple pull requests. You can name your branch whatever you want, but it's recommended to name it something succinct and relevant to the changes you will be making.
+You will be committing your changes to a new branch rather than to `master`. Using branches allows you to work on multiple pull requests without conflicts. You can name your branch whatever you want, but it's recommended to name it something succinct and relevant to the changes you will be making.
 
-Run the following command to create a new branch. Replace `branch_name` with the name you wish to give your branch.
+Run the following commands to create a new branch. Replace `branch_name` with the name you wish to give your branch.
 
 ```bash
+git fetch --all
 git checkout --no-track -b branch_name upstream/master
 ```
 
