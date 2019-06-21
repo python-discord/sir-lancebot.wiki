@@ -4,6 +4,7 @@ This is a basic guide only meant to get you started with git. For in-depth resou
 2. [Adding Upstream Remote](#adding-upstream-remote)
 3. [Creating a New Branch](#creating-a-new-branch)
 4. [Staging Changes](#staging-changes)
+4. [Discarding Changes](#discarding-changes)
 5. [Committing Changes](#committing-changes)
 6. [Pushing Commits](#pushing-commits)
 7. [Pulling Changes](#pulling-changes)
@@ -67,6 +68,18 @@ git add .
 
 # Unstage a file
 git reset -- path/to/file.py
+```
+
+### Discarding Changes
+
+Be careful, these operations are irreversible!
+
+```bash
+# Discard changes to an unstaged file
+git checkout -- path/to/file
+
+# Discard ALL uncommitted changes
+git reset --hard HEAD
 ```
 
 ### Committing Changes
