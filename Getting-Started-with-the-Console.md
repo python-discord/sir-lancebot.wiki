@@ -14,6 +14,7 @@ cd seasonalbot
 git remote add upstream https://github.com/python-discord/seasonalbot.git
 
 # Replace branch_name with the desired name
+git fetch --all
 git checkout --no-track -b branch_name upstream/master
 ```
 
