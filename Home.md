@@ -42,9 +42,9 @@ The basic workflow is as follows:
 2. Commit some changes to that branch
 3. Test your changes on your test server
 4. Push the commits
-5. [[Create a pull request|Creating a Pull Request]]
+5. [[Create a pull request|Pull Requests#creating-a-pull-request]]
 6. Address any automated checks (the Azure DevOps builds) that fail on your pull request
-7. Let people know your pull request is ready for reviews
+7. Let people know your pull request is ready for [[reviews|Pull Requests#review-process]]
 8. Address any requested changes left by reviewers
 9. The pull request will be merged once it gets two approvals
 
@@ -52,12 +52,6 @@ For details, refer to one of the following guides:
 
 * [[Working with Git in PyCharm]]
 * [[Working with the Git CLI]]
-
-When you start working on a new pull request, you should create a new branch just for that pull request. This keeps your `master` branch clean so you can pull changes from the original repository without pulling the same commits you've already added to your fork.
-
-Once you finish a pull request, you can delete your branch and pull the changes from the original repository into your master branch. With the master branch updated, you can now create a new branch to work on something else.
-
-Note: You should never commit directly to the original repository's `master` branch. All additions to the `master` branch of the original repository **must** be put through a PR first.
 
 #### Git Hooks with pre-commit
 
