@@ -14,7 +14,9 @@ cd seasonalbot
 
 ### Adding Upstream Remote
 
-Adding a _remote_ to the main GitHub repository you forked off will allow you to later update your fork with changes from the main repository.
+Adding a _remote_ to the main GitHub repository you forked off will allow you to later update your fork with changes from the main repository. 
+
+Generally, a _remote_ designates a repository that is on GitHub rather than on your computer. `origin` will refer to your fork on GitHub. `upstream` will refer to the main repository on GitHub.
 
 ```bash
 git remote add upstream https://github.com/python-discord/seasonalbot.git
@@ -85,4 +87,17 @@ git push -u origin branch_name
 Any subsequent pushes can be done with just `git push`.
 
 ### Pulling Changes
-TODO
+
+Sometimes you want to update your repository with changes from GitHub. This could be the case if you were working on the pull request on two different computers and one of them has an outdated local repository. You can pull the changes from GitHub with:
+
+```bash
+git pull
+```
+
+You can also pull changes from other branches such as from branch `master` in `upstream`:
+
+```bash
+git pull upstream master
+```
+
+This should generally only be needed if there are [merge conflicts](https://help.github.com/en/articles/about-merge-conflicts) that you need to resolve manually. Conflicts arise when you change the same code that someone else has changed and pushed since you last updated your local repository.
