@@ -43,9 +43,10 @@ The basic workflow is as follows:
 3. Test your changes on your test server
 4. Push the commits
 5. [[Create a pull request|Creating a Pull Request]]
-6. Let people know your pull request is ready for reviews
-7. Address any requested changes left by reviewers
-8. The pull request will be merged once it gets two approvals
+6. Address any automated checks (the Azure DevOps builds) that fail on your pull request
+7. Let people know your pull request is ready for reviews
+8. Address any requested changes left by reviewers
+9. The pull request will be merged once it gets two approvals
 
 For details, refer to one of the following guides:
 
