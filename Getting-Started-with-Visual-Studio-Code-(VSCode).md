@@ -13,8 +13,42 @@ If you haven't already done so, [[create a test server|Creating a Test Server]],
 
 # What Is VSCode?
 
+Visual Studio Code (VSCode) is a lightweight but powerful source code editor which runs on your desktop and is available for Windows, macOS and Linux. It comes with built-in support for JavaScript, TypeScript and Node.js and has a rich ecosystem of extensions for other languages (such as C++, C#, Java, Python, PHP, Go) and runtimes (such as .NET and Unity).
+
+VSCode is [open source](https://github.com/microsoft/vscode) and can be downloaded for free [here](https://code.visualstudio.com/)
+
 # Configuration
+## Python Extension
+If you haven't already installed it, we highly recommend you install [Microsoft's Python Extension](https://marketplace.visualstudio.com/items?itemName=ms-python.python), which provides powerful tools to make writing Python code a breeze. The remainder of this tutorial assumes that this extension (and Python 3.7!) is installed.
+
+## Debug Configuration
+[insert steps here]
+
+Here's a sample configuration:
+```json
+{
+    "version": "0.2.0",
+    "configurations": [
+        {
+            "name": "Seasonalbot",
+            "type": "python",
+            "request": "launch",
+            "module": "bot",
+            "env": {
+                "SEASONALBOT_TOKEN": "",
+                "SEASONALBOT_GUILD": "",
+                "SEASONALBOT_ADMIN_ROLE_ID": "",
+                "CHANNEL_SEASONALBOT_CHAT": "",
+                "CHANNEL_DEVLOG": "",
+                "SEASONALBOT_DEBUG": true,
+                "SEASON_OVERRIDE": "easter"
+            }
+        }
+    ]
+}
+```
 
 # Running the Bot
 
 # Further Reading
+* Microsoft's [Getting Started with Python in VS Code](https://code.visualstudio.com/docs/python/python-tutorial)
