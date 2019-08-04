@@ -35,13 +35,24 @@ Here's a sample configuration:
             "request": "launch",
             "module": "bot",
             "env": {
+                "PREFIX": "",
                 "SEASONALBOT_TOKEN": "",
+                "SEASONALBOT_DEBUG": "true",
                 "SEASONALBOT_GUILD": "",
-                "SEASONALBOT_ADMIN_ROLE_ID": "",
-                "CHANNEL_SEASONALBOT_CHAT": "",
+                "SEASON_OVERRIDE": "",
+                "CHANNEL_ANNOUNCEMENTS": "",
                 "CHANNEL_DEVLOG": "",
-                "SEASONALBOT_DEBUG": true,
-                "SEASON_OVERRIDE": "easter"
+                "CHANNEL_SEASONALBOT_CHAT": "",
+                "CHANNEL_SEASONALBOT_COMMANDS": "",
+                "CHANNEL_SEASONALBOT_VOICE": "",
+                "CHANNEL_SHOW_YOUR_PROJECTS": "",
+                "AOC_JOIN_CODE": "",
+                "AOC_ROLE_ID": "",
+                "LOVEFEST_ROLE_ID": "",
+                "SEASONALBOT_ADMIN_ROLE_ID": "",
+                "OMDB_API_KEY": "",
+                "TMDB_API_KEY": "",
+                "YOUTUBE_API_KEY": "",
             }
         }
     ]
