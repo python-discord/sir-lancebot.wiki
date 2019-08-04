@@ -1,4 +1,18 @@
-Create a text file named `.env` (*Note: The entire file name is literally `.env`*) in your project root and copy the following text into it:
+Create a text file named `.env` (*Note: The entire file name is literally `.env`*) in your project root:
+
+Unix/Git Bash:
+```bash
+touch /path/to/project/.env
+```
+
+Windows Command Prompt:
+```batch
+type nul > path\to\project\.env
+```
+
+*The error `The system cannot find the file specified.` can be safely ignored.*
+
+Open the file with any text editor and copy the following text into it:
 
 ```
 SEASONALBOT_DEBUG=True
