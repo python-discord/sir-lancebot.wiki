@@ -23,9 +23,9 @@ VSCode is [open source](https://github.com/microsoft/vscode) and can be download
 If you haven't already installed it, we highly recommend you install [Microsoft's Python Extension](https://marketplace.visualstudio.com/items?itemName=ms-python.python), which provides powerful tools to make writing Python code a breeze. The remainder of this tutorial assumes that this extension (and Python 3.7!) is installed.
 
 ## Debug Configuration
-[insert steps here]
+VSCode's Python Extension provides a built-in debugger for debugging your Python project, which supports local environment configurations. Check out Microsoft's [Python Debug Configurations in Visual Studio Code](https://code.visualstudio.com/docs/python/debugging) article for instructions on getting started with the debugger.
 
-Here's a sample configuration:
+Here's a sample configuration framework for Seasonalbot:
 ```json
 {
     "version": "0.2.0",
