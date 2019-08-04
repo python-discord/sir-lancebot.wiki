@@ -9,7 +9,8 @@ If you haven't already done so, [[create a test server|Creating a Test Server]],
 1. [What is VSCode?](#what-is-vscode)
 2. [Configuration](#configuration)
 3. [Running the Bot](#running-the-bot)
-4. [Further Reading](#further-reading)
+4. [Helpful VSCode Extensions](#helpful-vscode-extensions)
+5. [Further Reading](#further-reading)
 
 # What Is VSCode?
 
@@ -60,6 +61,8 @@ Here's a sample configuration:
 ```
 
 # Running the Bot
+
+# Helpful VSCode Extensions
 
 # Further Reading
 * Microsoft's [Getting Started with Python in VS Code](https://code.visualstudio.com/docs/python/python-tutorial)
