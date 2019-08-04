@@ -60,6 +60,8 @@ Here's a sample configuration framework for Seasonalbot:
 }
 ```
 
+**NOTE:** If you don't intend to configure an environment variable, ensure that it's removed from the configuration rather than left as an empty string `""` as this can cause exceptions to be raised on bot instantiation (e.g. trying to do `int("")`).
+
 # Running the Bot
 
 # Helpful VSCode Extensions
