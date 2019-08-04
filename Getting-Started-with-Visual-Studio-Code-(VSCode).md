@@ -63,6 +63,24 @@ Here's a sample configuration framework for Seasonalbot:
 # Running the Bot
 
 # Helpful VSCode Extensions
+Microsoft has provided a fully featured API for extension authoring, which has led to an [extensive catalog of community-developed extensions](https://marketplace.visualstudio.com/vscode) for VSCode that turn it into a highly functional developer environment.
+
+Here are some of the PyDis community's favorite extensions to help you get started:
+
+### [Visual Studio IntelliCode](https://marketplace.visualstudio.com/items?itemName=VisualStudioExptTeam.vscodeintellicode)
+The Visual Studio IntelliCode extension provides AI-assisted development features for Python developers in Visual Studio Code, providing code suggestions based on understanding your code context combined with machine learning.
+
+### [Settings Sync](https://marketplace.visualstudio.com/items?itemName=Shan.code-settings-sync)
+Settings Sync utilizes a GitHub Gist to synchronize your VSCode environment, including extensions and settings, across multiple machines.
+
+### [Project Manager](https://marketplace.visualstudio.com/items?itemName=alefragnani.project-manager)
+Project Manager allows you to bookmark your project workspaces, allowing you to quickly move between project folders.
+
+### [GitLens](https://marketplace.visualstudio.com/items?itemName=eamodio.gitlens)
+GitLens supercharges the Git capabilities built into Visual Studio Code. It helps you to visualize code authorship at a glance via Git blame annotations and code lens, seamlessly navigate and explore Git repositories, gain valuable insights via powerful comparison commands, and so much more.
+
+### [Bracket Pair Colorizer](https://marketplace.visualstudio.com/items?itemName=CoenraadS.bracket-pair-colorizer)
+This extension allows matching brackets to be identified with colours. The user can define which tokens to match, and which colours to use.
 
 # Further Reading
 * Microsoft's [Getting Started with Python in VS Code](https://code.visualstudio.com/docs/python/python-tutorial)
