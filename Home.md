@@ -30,6 +30,7 @@ Once you have your fork, you need to download it onto your computer. This is don
 Cloning and installing dependencies may be done differently depending on your code editor/IDE, so different guides have been written to explain those processes in detail. If you are new to this you may find it easier to use PyCharm. Refer to one of the following guides:
 
 * [[PyCharm|Getting Started with PyCharm]]
+* [[Visual Studio Code|Getting Started with Visual Studio Code (VSCode)]]
 * [[Command Line|Getting Started with the Command Line]]
 
 ### Working with Git
